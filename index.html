@@ -194,6 +194,14 @@ h2.sign {
 }
 .news li h3 { font-size: 1.15rem; margin-bottom: 4px; }
 
+/* 달리는 법 */
+.how { margin-bottom: 56px; }
+.howto { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; align-items: center; }
+.howto h3 { font-size: 1.25rem; margin-bottom: 4px; }
+.howto * + h3 { margin-top: 18px; }
+.howto ol { margin: 0; padding-left: 1.4em; }
+.howto .picture { grid-area: auto; transform: none; animation: none; }
+
 /* 설치 순서: 사다리를 따라 내려가며 읽음 */
 .steps { list-style: none; margin: 0; padding: 0; counter-reset: step; position: relative; }
 .steps::before {
@@ -328,6 +336,7 @@ footer summary { font-size: .95rem; margin-top: 14px; }
   .get { align-self: start; }
   .picture { transform: rotate(1.2deg); }
   .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; align-items: start; }
+  .howto { grid-template-columns: minmax(0, 7fr) minmax(0, 6fr); gap: 40px; }
 }
 @media (min-width: 960px) {
   .news ul, .shots ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -356,7 +365,7 @@ footer summary { font-size: .95rem; margin-top: 14px; }
     </div>
 
     <figure class="picture">
-      <img src="assets/01_menu.webp" width="1280" height="720" alt="게임 첫 화면. 아파트 단지 길에 카트들이 서 있고, 혼자 하기와 같이 하기 버튼이 있다.">
+      <img src="assets/02_drive.webp" width="1280" height="720" alt="아파트 단지 길을 달리는 화면. 왼쪽에 큰 화살표 둘, 오른쪽에 브레이크와 엑셀이 있다.">
     </figure>
 
     <div class="get">
@@ -383,6 +392,43 @@ footer summary { font-size: .95rem; margin-top: 14px; }
 <div class="road" aria-hidden="true"></div>
 
 <main class="wrap">
+  <section class="news" aria-labelledby="h-news">
+    <h2 class="sign" id="h-news">0.2에서 새로워졌어요</h2>
+    <div class="keep">
+      <h3>두 전화 모두 새 판을 깔아야 같이 할 수 있어요</h3>
+      <p>0.1과 0.2는 서로의 방이 보이지 않아요. 지우지 말고 그대로 덮어 설치하면 돼요.</p>
+    </div>
+    <ul>
+      <li><h3>엑셀과 브레이크</h3><p>오른쪽에 두 페달이 생겼어요. 어린이 단계에서는 엑셀을 밟지 않아도 저절로 가요.</p></li>
+      <li><h3>코스 열두 개</h3><p>가게 거리, 물놀이터, 눈 오는 날, 커다란 운동방, 가을 숲길, 지하 미로, 비 오는 야시장, 옥상 하늘길까지 아홉 개가 늘었어요.</p></li>
+      <li><h3>컵 대회</h3><p>네 코스를 이어 달려 점수를 모아요. 컵은 세 개예요.</p></li>
+      <li><h3>기록 재기</h3><p>가장 빨랐던 내 그림자와 함께 달려요.</p></li>
+      <li><h3>도전 열 가지</h3><p>별 모으기, 재주 넘기, 요리조리 피하기처럼 하나씩 해 봐요.</p></li>
+      <li><h3>별로 여는 색</h3><p>달리기만 해도 별이 모여요. 별이 차면 카트의 새 색이 열려요. 뽑기도 광고도 없어요.</p></li>
+    </ul>
+  </section>
+
+  <section class="how" aria-labelledby="h-how">
+    <h2 class="sign" id="h-how">달리는 법</h2>
+    <div class="howto">
+      <figure class="picture flat">
+        <img src="assets/02_slide.webp" width="1280" height="720" loading="lazy" alt="카트가 굽이에서 미끄러지고, 바퀴 옆에 별이 차오른다.">
+      </figure>
+      <div>
+        <h3>페달</h3>
+        <p><b>엑셀</b>을 누르고 있으면 달리고, 떼면 천천히 느려져요. <b>브레이크</b>는 세워 주고, 선 채로 누르고 있으면 뒤로 가요.</p>
+        <h3>미끄러지기</h3>
+        <ol>
+          <li>화살표로 돌면서 <b>브레이크를 톡</b> 쳐요. 엑셀은 계속 눌러요.</li>
+          <li>미끄러지는 동안 별이 하나, 둘, 셋 차올라요.</li>
+          <li>화살표를 놓으면 별만큼 <b>부스터</b>가 나가요.</li>
+        </ol>
+        <h3>더 빨리 가려면</h3>
+        <p>출발할 때 <b>1</b>이 보이면 엑셀을 밟아요. 뛰어올랐을 때 브레이크를 톡 치면 재주를 넘어요. 앞차 바로 뒤에 붙으면 바람을 타요.</p>
+      </div>
+    </div>
+  </section>
+
   <div class="cols">
     <section aria-labelledby="h-install">
       <h2 class="sign" id="h-install">설치하는 순서</h2>
@@ -448,15 +494,16 @@ footer summary { font-size: .95rem; margin-top: 14px; }
 
   <section aria-labelledby="h-check" style="margin-top:56px">
     <h2 class="sign" id="h-check">이것만 봐 주세요</h2>
-    <p class="honest"><strong>아직 실제 휴대전화에서 돌려 보지 않았어요.</strong> 컴퓨터와 가상 휴대전화에서만 확인했어요. 해 본 것을 눌러 표시해 주세요. 표시는 이 브라우저에 남아요.</p>
+    <p class="honest"><strong>아직 실제 휴대전화에서 돌려 보지 않았어요.</strong> 컴퓨터와 가상 휴대전화에서만 확인했어요. 진짜 전화에서 화면이 얼마나 매끄러운지, 손가락 둘로 화살표와 페달을 누르기 편한지, 두 전화가 와이파이와 블루투스로 잘 이어지는지, 소리가 알맞은지는 아직 몰라요. 해 본 것을 눌러 표시해 주세요. 표시는 이 브라우저에 남아요.</p>
     <ul class="checks">
-      <li><label><input type="checkbox" data-key="0.1-install"><span>설치되고 실행돼요</span></label></li>
-      <li><label><input type="checkbox" data-key="0.1-alone"><span>혼자서 한 경주를 끝까지 달릴 수 있어요</span></label></li>
-      <li><label><input type="checkbox" data-key="0.1-smooth"><span>달릴 때 화면이 끊기지 않아요</span></label></li>
-      <li><label><input type="checkbox" data-key="0.1-buttons"><span>방향 버튼과 미끄러지기 버튼을 함께 누를 수 있어요</span></label></li>
-      <li><label><input type="checkbox" data-key="0.1-wifi"><span>같은 와이파이에서 두 대가 함께 달려요</span></label></li>
-      <li><label><input type="checkbox" data-key="0.1-bt"><span>블루투스로 두 대가 함께 달려요</span></label></li>
-      <li><label><input type="checkbox" data-key="0.1-sound"><span>소리가 너무 크거나 이상하지 않아요</span></label></li>
+      <li><label><input type="checkbox" data-key="0.2-install"><span>설치되고 실행돼요</span></label></li>
+      <li><label><input type="checkbox" data-key="0.2-alone"><span>혼자서 한 경주를 끝까지 달릴 수 있어요</span></label></li>
+      <li><label><input type="checkbox" data-key="0.2-smooth"><span>달릴 때 화면이 끊기지 않아요</span></label></li>
+      <li><label><input type="checkbox" data-key="0.2-buttons"><span>화살표와 엑셀, 브레이크를 함께 누를 수 있어요</span></label></li>
+      <li><label><input type="checkbox" data-key="0.2-slide"><span>돌면서 브레이크를 톡 치면 미끄러져요</span></label></li>
+      <li><label><input type="checkbox" data-key="0.2-wifi"><span>같은 와이파이에서 두 대가 함께 달려요</span></label></li>
+      <li><label><input type="checkbox" data-key="0.2-bt"><span>블루투스로 두 대가 함께 달려요</span></label></li>
+      <li><label><input type="checkbox" data-key="0.2-sound"><span>소리가 너무 크거나 이상하지 않아요</span></label></li>
     </ul>
     <p class="count" id="count" aria-live="polite"></p>
   </section>
@@ -465,27 +512,39 @@ footer summary { font-size: .95rem; margin-top: 14px; }
     <h2 class="sign" id="h-shots">게임 화면</h2>
     <ul>
       <li><figure>
-        <img src="assets/01_garage.webp" width="1280" height="720" loading="lazy" alt="지하주차장 안을 카트가 달린다. 초록 바닥 양쪽에 차들이 서 있고, 한 카트는 비눗방울에 싸여 있다.">
-        <figcaption>주차장 길</figcaption>
+        <img src="assets/02_street.webp" width="1280" height="720" loading="lazy" alt="가게 거리. 카트들이 간판이 가득한 건물 앞을 달린다.">
+        <figcaption>가게 거리</figcaption>
       </figure></li>
       <li><figure>
-        <img src="assets/01_hill.webp" width="1280" height="720" loading="lazy" alt="단지 언덕길을 노란 사다리차 카트와 파란 욕조 카트가 달린다.">
-        <figcaption>언덕 한 바퀴</figcaption>
+        <img src="assets/02_sky.webp" width="1280" height="720" loading="lazy" alt="옥상 하늘길. 카트들이 아파트 지붕 위에 놓인 길을 달린다.">
+        <figcaption>옥상 하늘길</figcaption>
       </figure></li>
       <li><figure>
-        <img src="assets/01_sunset.webp" width="1280" height="720" loading="lazy" alt="노을 진 단지 길. 카트가 물풍선을 던진다.">
-        <figcaption>노을 놀이터</figcaption>
+        <img src="assets/02_night.webp" width="1280" height="720" loading="lazy" alt="비 오는 야시장. 등불이 켜진 좌판 사이를 카트들이 달린다.">
+        <figcaption>비 오는 야시장</figcaption>
       </figure></li>
       <li><figure>
-        <img src="assets/01_pick.webp" width="1280" height="720" loading="lazy" alt="누가 탈까요? 화면. 운전자 여섯 명과 카트 네 대, 어려움 세 단계를 고른다.">
+        <img src="assets/02_item.webp" width="1280" height="720" loading="lazy" alt="가을 숲길에서 비눗방울에 싸인 카트. 화면 오른쪽에 아이템 버튼이 있다.">
+        <figcaption>아이템 여덟 가지</figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="assets/02_courses.webp" width="1280" height="720" loading="lazy" alt="코스를 고르는 화면. 첫 쪽에 코스 여섯 개의 사진이 있다.">
+        <figcaption>코스 열두 개</figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="assets/02_cups.webp" width="1280" height="720" loading="lazy" alt="컵 대회 화면에 컵 세 개와 코스 네 개씩이 있다.">
+        <figcaption>컵 대회</figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="assets/02_missions.webp" width="1280" height="720" loading="lazy" alt="도전 화면에 도전 열 가지와 받은 별이 있다.">
+        <figcaption>도전 열 가지</figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="assets/02_pick.webp" width="1280" height="720" loading="lazy" alt="운전자 여섯 명과 카트 네 대, 어려움 세 단계를 고르는 화면.">
         <figcaption>운전자와 카트 고르기</figcaption>
       </figure></li>
       <li><figure>
-        <img src="assets/01_courses.webp" width="1280" height="720" loading="lazy" alt="어디에서 달릴까요? 화면에 코스 세 개가 있다.">
-        <figcaption>코스 고르기</figcaption>
-      </figure></li>
-      <li><figure>
-        <img src="assets/01_podium.webp" width="1280" height="720" loading="lazy" alt="모두 잘 달렸어요! 네 명이 등수 칸 위에 있고, 모두 별을 받았다.">
+        <img src="assets/02_podium.webp" width="1280" height="720" loading="lazy" alt="시상대에 네 명이 서 있고 모두 별을 받았다.">
         <figcaption>모두 별을 받는 시상대</figcaption>
       </figure></li>
     </ul>
