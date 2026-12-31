@@ -194,6 +194,9 @@ h2.sign {
 }
 .news li h3 { font-size: 1.15rem; margin-bottom: 4px; }
 
+.news ul.fixed { display: block; list-style: disc; padding-left: 1.3em; }
+.news .fixed li { background: none; box-shadow: none; border-radius: 0; padding: 2px 0; }
+
 /* 달리는 법 */
 .how { margin-bottom: 56px; }
 .howto { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; align-items: center; }
@@ -394,6 +397,16 @@ footer summary { font-size: .95rem; margin-top: 14px; }
 <main class="wrap">
   <section class="news" aria-labelledby="h-news">
     <h2 class="sign" id="h-news">0.2에서 새로워졌어요</h2>
+    <div class="keep">
+      <h3>0.2.1에서 고친 것</h3>
+      <ul class="fixed">
+        <li>엄마, 아빠, 남자아이가 다른 사람들과 같은 그림체가 되었어요.</li>
+        <li>뒤로 단추를 한 번 누르면 한 번만 돌아가요.</li>
+        <li>시상대에서 실수로 집으로 가지 않아요.</li>
+        <li>글을 몰라도 고를 수 있게 더 많은 곳에서 말로 알려 줘요.</li>
+        <li>같이 하기에서 기다리는 동안 무엇을 기다리는지 보여 줘요.</li>
+      </ul>
+    </div>
     <div class="keep">
       <h3>두 전화 모두 새 판을 깔아야 같이 할 수 있어요</h3>
       <p>0.1과 0.2는 서로의 방이 보이지 않아요. 지우지 말고 그대로 덮어 설치하면 돼요.</p>
